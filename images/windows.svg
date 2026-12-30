@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="84" viewBox="0 0 360 84" fill="none">
+ <title>Windows 10 / 11 · x64</title>
+ <style>
+ text{font-family:"Segoe UI","Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#c3c8d0}
+ .small{display:none}
+ @media(max-width:216px){.wide{display:none}.small{display:block}}
+ </style>
+ <rect width="100%" height="100%" fill="#121417"/>
+ <path d="M0 .5H360" stroke="#34363a"/>
+ 
+ <g class="wide">
+ <svg x="38" y="33" aria-hidden="true" class="win" width="16" height="16" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg"><path fill="#a2acb5" d="M0 0H10V10H0ZM12 0H22V10H12ZM0 12H10V22H0ZM12 12H22V22H12Z"/></svg>
+ <text x="65" y="48" font-size="18" font-weight="500">Windows 10 / 11 · x64</text>
+ </g>
+ <g class="small">
+ <svg x="24" y="24" aria-hidden="true" class="win" width="36" height="36" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg"><path fill="#bfc6cc" d="M0 0H10V10H0ZM12 0H22V10H12ZM0 12H10V22H0ZM12 12H22V22H12Z"/></svg>
+ <text x="189" y="55" text-anchor="middle" font-size="39" font-weight="600">Win 10/11 x64</text>
+ </g>
+</svg>

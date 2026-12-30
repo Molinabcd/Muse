@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="84" viewBox="0 0 180 84" fill="none">
+ <title>历史版本</title>
+ <style>
+ text{font-family:"Segoe UI","Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#f0efee}
+ .small{display:none}
+ @media(max-width:108px){.wide{display:none}.small{display:block}}
+ </style>
+ <rect width="100%" height="100%" fill="#121417"/>
+ <path d="M0 .5H180" stroke="#34363a"/>
+ <path d="M.5 27V57" stroke="#34373a"/>
+ <g class="wide">
+ <svg x="31" y="31" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ff704f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>
+ <text x="62" y="48" font-size="19" font-weight="600">历史版本</text>
+ </g>
+ <g class="small">
+ 
+ <text x="90" y="55" text-anchor="middle" font-size="35" font-weight="600">历史版本</text>
+ </g>
+</svg>
