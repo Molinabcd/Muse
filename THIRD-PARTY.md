@@ -1,6 +1,6 @@
 # Muse 1.0 · 第三方组件与源码
 
-以下资料对应 Windows x64 的 [v1.0.0 发布包](https://github.com/Molinabcd/Muse/releases/tag/v1.0.0)。解压便携版或打开安装目录，在 `current` 下可以找到 `Licenses`、`Models` 和 `tools`。其中 `Licenses/ThirdParty.txt` 列出了其余依赖的版本、版权声明和来源。
+Muse 1.0.1 与 [1.0.0](https://github.com/Molinabcd/Muse/releases/tag/v1.0.0) 使用相同的第三方组件。以下资料适用于这两个 Windows x64 版本。解压便携版或打开安装目录，在 `current` 下可以找到 `Licenses`、`Models` 和 `tools`。其中 `Licenses/ThirdParty.txt` 列出了其余依赖的版本、版权声明和来源。
 
 ## FFmpeg 与 FFprobe
 

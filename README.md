@@ -1,5 +1,5 @@
 <p align="center">
-<a name="muse"></a><a href="#guide"><picture><source media="(max-width: 700px)" srcset="./images/m-muse.webp"><img align="top" width="100%" src="./images/muse.webp" alt="Muse 1.0 · Windows 本地音乐播放器。查看使用说明"></picture></a><br>
+<a name="muse"></a><a href="#guide"><picture><source media="(max-width: 700px)" srcset="./images/m-muse.webp"><img align="top" width="100%" src="./images/muse.webp" alt="Muse 1.0.1 · Windows 本地音乐播放器。查看使用说明"></picture></a><br>
 <a href="https://github.com/Molinabcd/Muse/releases/latest/download/Muse.Player-win-Setup.exe"><picture><source media="(max-width: 700px)" srcset="./images/m-setup.webp"><img align="top" width="25%" src="./images/setup.webp" alt="下载 Muse 安装版，Windows x64 EXE"></picture></a><a href="https://github.com/Molinabcd/Muse/releases/latest/download/Muse.Player-win-Portable.zip"><picture><source media="(max-width: 700px)" srcset="./images/m-portable.webp"><img align="top" width="15%" src="./images/portable.webp" alt="下载 Muse 便携版，Windows x64 ZIP"></picture></a><a href="#portraits"><picture><source media="(max-width: 700px)" srcset="./images/m-portrait.webp"><img align="top" width="60%" src="./images/portrait.webp" alt="了解角色外观设置"></picture></a><br>
 <a href="#desktop"><picture><source media="(max-width: 700px)" srcset="./images/m-player.webp"><img align="top" width="100%" src="./images/player.webp" alt="关闭角色显示后的歌词页，保留唱片封面、逐字歌词和进度波形。右侧是桌面迷你窗的收起状态和播放控制区。"></picture></a><br>
 <a href="#install"><img align="top" width="33.33333%" src="./images/windows.svg" alt="Windows 10 / 11 x64"></a><a href="#guide"><img align="top" width="16.66666%" src="./images/nav-guide.svg" alt="使用说明"></a><a href="#install"><img align="top" width="16.66666%" src="./images/nav-install.svg" alt="安装与更新"></a><a href="https://github.com/Molinabcd/Muse/releases"><img align="top" width="16.66666%" src="./images/nav-history.svg" alt="历史版本"></a><a href="https://github.com/Molinabcd/Muse/issues"><img align="top" width="16.66666%" src="./images/nav-issues.svg" alt="问题反馈"></a>
@@ -24,7 +24,7 @@
 | <kbd>←</kbd>　<kbd>→</kbd> | 后退或前进 5 秒 |
 | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>↑</kbd> / <kbd>↓</kbd> | 增大或降低音量，每次调整 4 个百分点 |
 | <kbd>O</kbd> | 切换播放模式 |
-| <kbd>D</kbd> | 和点击左下角的骰子一样，随机选另一首歌，保留当前播放模式 |
+| <kbd>D</kbd> | 随机一首。也可以点击骰子，播放模式和队列顺序保持不变 |
 
 全局快捷键默认关闭。想在其他应用里控制播放，可在「设置 → 快捷键」开启全局快捷键，沿用预设组合或自行更改。若 Windows 提示按键已被占用，可先解除其他软件的绑定或改用别的组合。
 
